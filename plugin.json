@@ -1,6 +1,6 @@
 {
   "id": "io.anotherme.contacts",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "title": "Contacts",
   "description": "Relationship-aware contacts with channels, important dates, provenance and explicit merge review. vCard and full-fidelity JSON import/export.",
   "source_repository": "https://github.com/MatousVavra/anotherme-app-contacts",
